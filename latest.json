@@ -1,1 +1,1 @@
-{"build": "2026-12-20-31", "sha256": "e07a53b454b6fee973639bbce42a86fa34207cad1d9060bb3b4597be238f880b", "shell": 2, "notes": "Speed and power savings: sprite, snow and glow use much less CPU and pause while the app is behind your game."}
+{"build": "2026-12-20-32", "sha256": "147e90e8d52e0f93229d30a591d82789b4a603dad9dd4e2ddd550f84bfd4925a", "shell": 2, "notes": "Contents page now says Camp Tools."}
