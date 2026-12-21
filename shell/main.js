@@ -1,6 +1,13 @@
 const {app,BrowserWindow,shell,Menu,ipcMain,globalShortcut,screen,dialog,net}=require('electron');
 const path=require('path'),fs=require('fs'),crypto=require('crypto');
-const dir=()=>path.join(app.getPath('documents'),'Monsters and Memories Guidebook','Backups');
+const OLDNAME='Monsters and Memories Guidebook';
+/* One-time move from the old app name: copy saved data and backups into the new folders, never delete the old ones */
+(function(){try{const cp=(a,b,f)=>fs.cpSync(a,b,{recursive:true,filter:f});
+ const nu=app.getPath('userData'),old=path.join(path.dirname(nu),OLDNAME);
+ if(old!==nu&&fs.existsSync(path.join(old,'Local Storage'))&&!fs.existsSync(path.join(nu,'Local Storage')))cp(old,nu,p=>!/(Singleton|lockfile|\.lock$|Cache|GPUCache|Code Cache)/i.test(path.basename(p)));
+ const dn=path.join(app.getPath('documents'),'Camp Tools'),dold=path.join(app.getPath('documents'),OLDNAME);
+ if(fs.existsSync(dold)&&!fs.existsSync(dn))cp(dold,dn)}catch(x){}})();
+const dir=()=>path.join(app.getPath('documents'),'Camp Tools','Backups');
 const OK=/^backup-\d{4}-\d{2}-\d{2}(-\d+)?\.json$/;
 ipcMain.handle('bk:write',(e,name,text)=>{try{if(!OK.test(name)||typeof text!=='string'||text.length>50e6)return false;
  fs.mkdirSync(dir(),{recursive:true});fs.writeFileSync(path.join(dir(),name),text);
@@ -78,7 +85,7 @@ function keys(){const reg=(k,f)=>{try{globalShortcut.register(k,f)}catch(x){}};
  reg('CommandOrControl+Alt+Down',()=>{if(ov.on)setOv({opacity:ov.opacity-0.1})});
  reg('CommandOrControl+Alt+C',()=>{if(win&&!win.isDestroyed())win.webContents.send('wb:toggle')})}
 function create(){
-  const w=new BrowserWindow({width:1280,height:850,title:'Monsters & Memories Guidebook',icon:path.join(__dirname,'assets','icon256.png'),autoHideMenuBar:true,webPreferences:{contextIsolation:true,sandbox:true,preload:path.join(__dirname,'preload.js')}});
+  const w=new BrowserWindow({width:1280,height:850,title:'Camp Tools',icon:path.join(__dirname,'assets','icon256.png'),autoHideMenuBar:true,webPreferences:{contextIsolation:true,sandbox:true,preload:path.join(__dirname,'preload.js')}});
   win=w;w.on('closed',()=>{win=null});Menu.setApplicationMenu(null);
   w.loadFile(pagePath());watch();w.webContents.on('did-fail-load',(e,c,d,u,main)=>{if(main&&stagedMeta()){try{fs.rmSync(cdir(),{recursive:true,force:true})}catch(x){}w.loadFile(bundled())}});
   w.webContents.setWindowOpenHandler(({url})=>{ if(/^https:\/\//.test(url)) shell.openExternal(url); return {action:'deny'}; });

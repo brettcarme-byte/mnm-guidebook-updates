@@ -1,1 +1,1 @@
-{"name":"monsters-and-memories-guidebook","productName":"Monsters and Memories Guidebook","version":"1.0.0","main":"main.js","description":"Unofficial interactive guidebook for Monsters & Memories","devDependencies":{"@electron/packager":"^20.3.1","electron":"^33.4.11"}}
+{"name":"camp-tools","productName":"Camp Tools","version":"1.0.0","main":"main.js","description":"Camp Tools: unofficial interactive guidebook and toolkit for Monsters & Memories","devDependencies":{"@electron/packager":"^20.3.1","electron":"^33.4.11"}}

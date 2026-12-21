@@ -1,3 +1,3 @@
-2649699189cd9db9e704f6215e4eccbe4c541ad5cbc422ccf9f51d3855ae8224  Monsters-and-Memories-Guidebook-darwin-arm64.zip
-216df5705b2d52a23295b415549524c9a74dca7c4e3563d4293bcd3c881cd946  Monsters-and-Memories-Guidebook-darwin-x64.zip
-44c16582832f050f3955c24555d8564f37bf8deab5e4f9377cb57627e6bd322e  Monsters-and-Memories-Guidebook-win32-x64.zip
+8a4601358eff217fa6f8246d488f542b1c3512d38b66e765f22fc1109b0a1922  Camp-Tools-darwin-arm64.zip
+9fab1184107c57a1f25f137aa598a8d36006da99b88d5bf1986b632d254da95d  Camp-Tools-darwin-x64.zip
+b31fcfdbc545b41e76a0629c2cb4fe8e8e1f31c37a9426eb222431127eba70eb  Camp-Tools-win32-x64.zip

@@ -1,17 +1,17 @@
-# Monsters and Memories Guidebook (unofficial)
+# Camp Tools (unofficial guide and toolkit for Monsters & Memories)
 
 An offline field guide for the MMORPG *Monsters & Memories*: races, classes, spells, zones, leveling route, maps and dungeons, quests, items, armour sets, tradeskills and factions, plus personal tools (notes, pins, spreadsheet, character progress and loot tracker) and an overlay mode that floats over the game.
 
 **Unofficial fan project. Not made by, endorsed by or affiliated with Niche Worlds Cult.** Game names belong to their owners. Game facts come from community sources and can be wrong or out of date. All artwork is original.
 
 ## Download and install
-Get the zip for your computer from the **Releases** page, unzip it and run **Monsters and Memories Guidebook**.
+Get the zip for your computer from the **Releases** page, unzip it and run **Camp Tools**.
 
 | Computer | File |
 |---|---|
-| Windows 10/11 (64-bit) | `Monsters-and-Memories-Guidebook-win32-x64.zip` |
-| Mac with Apple silicon (M1 or newer) | `Monsters-and-Memories-Guidebook-darwin-arm64.zip` |
-| Mac with an Intel chip | `Monsters-and-Memories-Guidebook-darwin-x64.zip` |
+| Windows 10/11 (64-bit) | `Camp-Tools-win32-x64.zip` |
+| Mac with Apple silicon (M1 or newer) | `Camp-Tools-darwin-arm64.zip` |
+| Mac with an Intel chip | `Camp-Tools-darwin-x64.zip` |
 
 The app is **not code-signed**, so your computer will warn you the first time:
 - **Windows:** SmartScreen says "Windows protected your PC". Choose **More info**, then **Run anyway**.
@@ -19,14 +19,14 @@ The app is **not code-signed**, so your computer will warn you the first time:
 
 ### Check your download
 `releases/SHA256SUMS.txt` lists the SHA-256 of each zip. They should match.
-- Windows (PowerShell): `Get-FileHash .\Monsters-and-Memories-Guidebook-win32-x64.zip -Algorithm SHA256`
-- Mac (Terminal): `shasum -a 256 Monsters-and-Memories-Guidebook-darwin-arm64.zip`
+- Windows (PowerShell): `Get-FileHash .\Camp-Tools-win32-x64.zip -Algorithm SHA256`
+- Mac (Terminal): `shasum -a 256 Camp-Tools-darwin-arm64.zip`
 
 ## Privacy
 - Your notes, pins, edits, spreadsheet, character history and settings stay on your computer. There is no account, no tracking and nothing is uploaded.
 - The desktop app reads only the character ledger files and `Player.log` in the game's data folder (Windows: `AppData\LocalLow\Niche Worlds Cult\Monsters and Memories`), read-only, to show your own progress. It does not change game files and does not read game memory or network traffic.
 - It fetches from the internet only: the guide update from this repository, and the Clickies list from the community wiki when you press **Load from wiki**.
-- Automatic backups are saved in `Documents\Monsters and Memories Guidebook\Backups`.
+- Automatic backups are saved in `Documents\Camp Tools\Backups (older installs used Monsters and Memories Guidebook)`.
 
 ## Updates
 The app checks this repository when it opens and every few hours, downloads a newer `index.html`, verifies it against the SHA-256 in `latest.json`, and offers **Reload now**. Your data is kept and a snapshot is taken first. If a new version fails to start, the app returns to the built-in guide. Camp Tools, View, Updates has **Check now** and **Use built-in guide**. Changes to the app shell itself need a new download, which is rare.

@@ -1,1 +1,1 @@
-{"build": "2026-12-20-28", "sha256": "68527a8131a9f5ba28b34b12824be1710538b1d9286e92b1cae7cb870907aba7", "shell": 2, "notes": "Dungeon mode for the explorer sprite (hides behind panels, peeks, torch, coins) and an inventory-style stone main background."}
+{"build": "2026-12-20-29", "sha256": "2e6ba739b1ade7febfe7b731a1e0207292c7d95e9f48d0ce66f2421a3a529f32", "shell": 2, "notes": "Renamed to Camp Tools. Inventory-style background and dungeon-mode explorer sprite."}
