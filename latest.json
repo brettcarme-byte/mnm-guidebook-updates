@@ -1,1 +1,1 @@
-{"build": "2026-12-20-26", "sha256": "2026679bed9e756a987ceeb8a29663abbdb0571c8e52b3e5fe8b24996affb5cf", "shell": 2, "notes": "Explorer sprite seasons"}
+{"build": "2026-12-20-28", "sha256": "68527a8131a9f5ba28b34b12824be1710538b1d9286e92b1cae7cb870907aba7", "shell": 2, "notes": "Dungeon mode for the explorer sprite (hides behind panels, peeks, torch, coins) and an inventory-style stone main background."}
