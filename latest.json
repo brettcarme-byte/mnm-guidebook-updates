@@ -1,1 +1,1 @@
-{"build": "2026-12-21-09", "sha256": "11d35e8b86d2a8900d1f916960b6e79c3e9cf8cbb91874a42e618cc4f7a7c77d", "shell": 2, "notes": "Niche Worlds Cult told us Camp Tools does not seem to violate their agreements. The app's notices now say so."}
+{"build": "2026-12-21-10", "sha256": "2308a9d29f17c0a6320bd13a9c2d9ab7985aa0371c773ed0a4194d934a2535a3", "shell": 2, "notes": "The PvP tracker is now logged by hand only: it no longer suggests possible kills from the game ledger. Your PvP log is kept."}
