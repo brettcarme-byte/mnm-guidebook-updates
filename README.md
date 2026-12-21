@@ -22,6 +22,10 @@ The app is **not code-signed**, so your computer will warn you the first time:
 - Windows (PowerShell): `Get-FileHash .\Camp-Tools-win32-x64.zip -Algorithm SHA256`
 - Mac (Terminal): `shasum -a 256 Camp-Tools-darwin-arm64.zip`
 
+## On a phone (web app)
+
+Camp Tools also runs as a web app. Open https://justaguyblazing.github.io/mnm-guidebook-updates/ in Safari (iPhone) or Chrome (Android), then Share, **Add to Home Screen**. It opens full screen and keeps working offline once loaded. The guide, maps, search, notes, spreadsheet, language swap and news all work. The game trackers (My characters, Loot tracker, live zone) and overlay mode need the desktop app, because they read the PC game's files. Your notes stay on that phone; use Backup to move them.
+
 ## Game rules notice
 
 Camp Tools is a fan-made tool. It has not been reviewed or approved by Niche Worlds Cult, the makers of Monsters & Memories.
