@@ -1,0 +1,3 @@
+6e20438251052b1d3d9b5abc4540902d36369a81419c2072bf1e1d211d8dc6f8  Monsters-and-Memories-Guidebook-win32-x64.zip
+2c38a1bb1de119ca10c75a459ad7c59938e8ea0b18f1bad36c3137fc474db47b  Monsters-and-Memories-Guidebook-darwin-arm64.zip
+258ae551857bfcc32ba0680c42c1d93dde661ea5a72d879bbcd8e4996860db19  Monsters-and-Memories-Guidebook-darwin-x64.zip
