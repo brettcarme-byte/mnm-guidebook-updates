@@ -32,11 +32,11 @@ In Settings & View there is a **Sync** card. It keeps notes, pins, marks, guide 
 
 ## Game rules notice
 
-Camp Tools is a fan-made tool. It has not been reviewed or approved by Niche Worlds Cult, the makers of Monsters & Memories.
+Camp Tools is an unofficial fan-made tool, not made by or affiliated with Niche Worlds Cult, the makers of Monsters & Memories. We described the app to them, including the log reading and the overlay, and on December 21, 2026 they told us it does not seem to violate anything in their agreements.
 
 - The desktop app only **reads** the game's character ledger files and `Player.log` (in `AppData\LocalLow\Niche Worlds Cult`) to show your own progress. It never changes them.
 - It does not touch game memory or game files, does not read the game's network traffic or your keyboard and mouse, and does not automate anything.
-- The game's Play Nice Policy and User Agreement contain wording about third-party tools (for example "screen readers/parsers") that the developers have not clarified for tools like this. Use it at your own discretion.
+- The game's rules can change, so use it at your own discretion.
 - The guide, maps, notes and spreadsheet work without any game access. You can choose no game folder, or use the web version.
 
 ## Privacy
