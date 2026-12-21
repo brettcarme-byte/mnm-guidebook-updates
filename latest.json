@@ -1,1 +1,1 @@
-{"build": "2026-12-20-19", "sha256": "8a56b096b66444c835a97bea27ab51bff606cdb4e25fd8ec15067a063e77e13a", "shell": 2, "notes": "Automatic updates"}
+{"build": "2026-12-20-20", "sha256": "c4ccfd10567bff4def0e0c667200f28db5b81bd5adca2f957f738bf89099d166", "shell": 2, "notes": "Overlay effects off by default, About and privacy card"}
