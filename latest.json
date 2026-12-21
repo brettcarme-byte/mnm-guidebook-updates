@@ -1,1 +1,1 @@
-{"build": "2026-12-21-07", "sha256": "c07bccbbfce82ea8b56ee2aad9864ab4c9a73f02d2812c80ed56ffacb824d294", "shell": 2, "notes": "Icon fixes: the selected chapter's icon now shows, and page titles no longer save the icon as a text edit. Less background work when idle."}
+{"build": "2026-12-21-08", "sha256": "7001b0394e034c1cdf783b3009c24bf78ed5770d2f76d084f04a719586bb7e68", "shell": 2, "notes": "Older desktop apps now show a message when a newer desktop version is available. Highlighted buttons are easier to read."}
