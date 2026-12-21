@@ -22,6 +22,15 @@ The app is **not code-signed**, so your computer will warn you the first time:
 - Windows (PowerShell): `Get-FileHash .\Camp-Tools-win32-x64.zip -Algorithm SHA256`
 - Mac (Terminal): `shasum -a 256 Camp-Tools-darwin-arm64.zip`
 
+## Game rules notice
+
+Camp Tools is a fan-made tool. It has not been reviewed or approved by Niche Worlds Cult, the makers of Monsters & Memories.
+
+- The desktop app only **reads** the game's character ledger files and `Player.log` (in `AppData\LocalLow\Niche Worlds Cult`) to show your own progress. It never changes them.
+- It does not touch game memory or game files, does not read the game's network traffic or your keyboard and mouse, and does not automate anything.
+- The game's Play Nice Policy and User Agreement contain wording about third-party tools (for example "screen readers/parsers") that the developers have not clarified for tools like this. Use it at your own discretion.
+- The guide, maps, notes and spreadsheet work without any game access. You can choose no game folder, or use the web version.
+
 ## Privacy
 - Your notes, pins, edits, spreadsheet, character history and settings stay on your computer. There is no account, no tracking and nothing is uploaded.
 - The desktop app reads only the character ledger files and `Player.log` in the game's data folder (Windows: `AppData\LocalLow\Niche Worlds Cult\Monsters and Memories`), read-only, to show your own progress. It does not change game files and does not read game memory or network traffic.
