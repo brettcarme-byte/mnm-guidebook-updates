@@ -1,1 +1,1 @@
-{"build": "2026-12-20-29", "sha256": "2e6ba739b1ade7febfe7b731a1e0207292c7d95e9f48d0ce66f2421a3a529f32", "shell": 2, "notes": "Renamed to Camp Tools. Inventory-style background and dungeon-mode explorer sprite."}
+{"build": "2026-12-20-30", "sha256": "e6ee1432c9398d9fe5ce0b98a896f747267cb209a69e544ef3cb51a4308e2f13", "shell": 2, "notes": "New optional PvP tracker chapter (turn on in Camp Tools, Settings & View)."}
