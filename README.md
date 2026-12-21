@@ -26,6 +26,10 @@ The app is **not code-signed**, so your computer will warn you the first time:
 
 Camp Tools also runs as a web app. Open https://brettcarme-byte.github.io/mnm-guidebook-updates/ in Safari (iPhone) or Chrome (Android), then Share, **Add to Home Screen**. It opens full screen and keeps working offline once loaded. The guide, maps, search, notes, spreadsheet, language swap and news all work. The game trackers (My characters, Loot tracker, live zone) and overlay mode need the desktop app, because they read the PC game's files. Your notes stay on that phone; use Backup to move them.
 
+## Sync between PC and phone
+
+In Settings & View there is a **Sync** card. It keeps notes, pins, marks, guide edits, the spreadsheet and items, characters and loot, and the PvP log the same on your devices. The data is stored in a secret gist on your own free GitHub account (optionally encrypted with a passphrase), so there is no server run by anyone else. You create a GitHub token that only has the "gist" permission, paste it once, then copy a pairing code to your phone. Characters and loot are view-only on a phone, because only the PC app can read the game's files. Nothing syncs unless you turn it on.
+
 ## Game rules notice
 
 Camp Tools is a fan-made tool. It has not been reviewed or approved by Niche Worlds Cult, the makers of Monsters & Memories.

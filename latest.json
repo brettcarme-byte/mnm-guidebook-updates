@@ -1,1 +1,1 @@
-{"build": "2026-12-21-04", "sha256": "34cbf4a8f5dc3702a8d7c40fef31c7e574637177ac01f51ff76a4225428203d9", "shell": 2, "notes": "Phone support: web app you can add to a home screen, a Chapters menu and layout fixes on small screens."}
+{"build": "2026-12-21-05", "sha256": "2a12036c6c7a5546caa71ccc8127a8a11d6f2a38c464870ea3e9f91511dc2642", "shell": 2, "notes": "New Sync card in Settings & View: share notes, pins, spreadsheet, characters, loot and PvP log between PC and phone through a private gist on your own GitHub account, optionally encrypted."}
