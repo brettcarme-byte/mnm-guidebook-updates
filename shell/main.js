@@ -78,7 +78,7 @@ function keys(){const reg=(k,f)=>{try{globalShortcut.register(k,f)}catch(x){}};
  reg('CommandOrControl+Alt+Down',()=>{if(ov.on)setOv({opacity:ov.opacity-0.1})});
  reg('CommandOrControl+Alt+C',()=>{if(win&&!win.isDestroyed())win.webContents.send('wb:toggle')})}
 function create(){
-  const w=new BrowserWindow({width:1280,height:850,title:'Monsters & Memories Guidebook',autoHideMenuBar:true,webPreferences:{contextIsolation:true,sandbox:true,preload:path.join(__dirname,'preload.js')}});
+  const w=new BrowserWindow({width:1280,height:850,title:'Monsters & Memories Guidebook',icon:path.join(__dirname,'assets','icon256.png'),autoHideMenuBar:true,webPreferences:{contextIsolation:true,sandbox:true,preload:path.join(__dirname,'preload.js')}});
   win=w;w.on('closed',()=>{win=null});Menu.setApplicationMenu(null);
   w.loadFile(pagePath());watch();w.webContents.on('did-fail-load',(e,c,d,u,main)=>{if(main&&stagedMeta()){try{fs.rmSync(cdir(),{recursive:true,force:true})}catch(x){}w.loadFile(bundled())}});
   w.webContents.setWindowOpenHandler(({url})=>{ if(/^https:\/\//.test(url)) shell.openExternal(url); return {action:'deny'}; });
