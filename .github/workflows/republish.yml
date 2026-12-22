@@ -1,0 +1,34 @@
+name: Republish releases
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: republish
+jobs:
+  republish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+    steps:
+      - name: Replace each release with an identical one
+        run: |
+          set -euo pipefail
+          for TAG in v2026.12.20 v2026.12.21; do
+            gh api "repos/$R/releases/tags/$TAG" > old.json
+            if [ "$(jq -r .author.login old.json)" = "github-actions[bot]" ]; then echo "$TAG already done"; continue; fi
+            OLD=$(jq -r .id old.json); NAME=$(jq -r .name old.json); jq -r '.body // ""' old.json > notes.md
+            rm -rf files; mkdir files
+            gh release download "$TAG" -R "$R" -D files
+            jq -r '.assets[] | "\(.digest | sub("sha256:";""))  files/\(.name)"' old.json | sha256sum -c -
+            [ "$(ls files | wc -l)" = "$(jq '.assets | length' old.json)" ]
+            LATEST=false; [ "$TAG" = v2026.12.21 ] && LATEST=true
+            NEW=$(jq -n --arg t "$TAG" --arg n "$NAME" --rawfile b notes.md '{tag_name:$t,name:$n,body:$b,draft:true}' | gh api "repos/$R/releases" --input - --jq .id)
+            for f in files/*; do
+              curl -fsS -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @"$f" "https://uploads.github.com/repos/$R/releases/$NEW/assets?name=$(basename "$f")" > /dev/null
+            done
+            gh api "repos/$R/releases/$NEW" > new.json
+            diff <(jq -r '.assets[] | .name + " " + .digest' old.json | sort) <(jq -r '.assets[] | .name + " " + .digest' new.json | sort)
+            gh api -X DELETE "repos/$R/releases/$OLD"
+            gh api -X PATCH "repos/$R/releases/$NEW" -F draft=false -f make_latest=$LATEST --jq '.tag_name + " published by " + .author.login'
+          done
