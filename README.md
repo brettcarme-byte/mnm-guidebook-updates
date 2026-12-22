@@ -30,6 +30,9 @@ Camp Tools also runs as a web app. Open https://justaguyblazing.github.io/mnm-gu
 
 In Settings & View there is a **Sync** card. It keeps notes, pins, marks, guide edits, the spreadsheet and items, characters and loot, and the PvP log the same on your devices. The data is stored in a secret gist on your own free GitHub account (optionally encrypted with a passphrase), so there is no server run by anyone else. You create a GitHub token that only has the "gist" permission, paste it once, then copy a pairing code to your phone. Characters and loot are view-only on a phone, because only the PC app can read the game's files. Nothing syncs unless you turn it on.
 
+## Feedback and bugs
+Press **Feedback & bugs** at the bottom of the chapter list. It opens a ready-made message in your email, or on GitHub as a public issue, and you press Send. The app sends nothing itself. If you leave the box ticked, the message includes the app build, system, open page and window size, and you can see these before you send.
+
 ## Game rules notice
 
 Camp Tools is an unofficial fan-made tool, not made by or affiliated with Niche Worlds Cult, the makers of Monsters & Memories. We described the app to them, including the log reading and the overlay, and on December 21, 2026 they told us it does not seem to violate anything in their agreements.
