@@ -1,1 +1,1 @@
-{"build": "2026-12-22-02", "sha256": "6bc1583a787a7ce6c756ec9e52fe853bcb0240e3f05ef1a3be74d00ceda66b7e", "shell": 2, "notes": "Settings & View tidied up: Turn on overlay is at the top, the rest folds into groups. Seasons in the overlay fixed."}
+{"build": "2026-12-22-03", "sha256": "194342319d98207354a96e35ca223f3a8fa0cf4387de58a742110791b0d94461", "shell": 2, "notes": "Optional link to the Blaze desktop buddy. Off unless you turn it on."}
