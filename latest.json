@@ -1,1 +1,1 @@
-{"build": "2026-12-22-01", "sha256": "439aa69a46af1e8365a36cf68e635f87b835daad41c8e2c6d5b1ce6162b4ddf2", "shell": 2, "notes": "Fixed: snow and leaves no longer vanish from the overlay while a game keeps the computer busy."}
+{"build": "2026-12-22-02", "sha256": "6bc1583a787a7ce6c756ec9e52fe853bcb0240e3f05ef1a3be74d00ceda66b7e", "shell": 2, "notes": "Settings & View tidied up: Turn on overlay is at the top, the rest folds into groups. Seasons in the overlay fixed."}
