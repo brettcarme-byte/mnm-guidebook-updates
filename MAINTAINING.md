@@ -12,6 +12,7 @@ The desktop app loads `index.html` from this repository (checked at launch and e
 A monthly refresh changes game data, dates, `BUILD` and one CHANGELOG entry only. Before committing, check `git diff` on `index.html` for anything else. Always start from the newest `main`, and never force-push.
 
 ## Keep as is
+- **Public edition only:** this repository, its releases and the web app carry the public edition. Private add-ons are never committed here, not even briefly. Start every update from this repository, never from a copy on someone's computer. `tools/make-feed.py` stops if it finds private add-on code; do not work around it.
 - **Project address:** the project lives at `justaguyblazing/mnm-guidebook-updates`. Desktop apps released up to v2026.12.21 still check the original address, which GitHub forwards here. Never create a repository with this name on the original account: that would end the forwarding and stop updates for those apps.
 - **Releases:** publish them through `.github/workflows/`, so they are posted by the GitHub Actions account.
 - **PvP tracker:** fights are logged by hand only. Do not detect or suggest kills from the ledger or log.
